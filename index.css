@@ -1,0 +1,72 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('../img/FUNDO.png') ;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+header {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 15px 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-right: 10vh;
+    
+}
+
+nav ul li a:hover {
+    color: #00bfff;
+}
+main {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 80px;
+}
+
+.content {
+    max-width: 500px;
+    text-align: right;
+    background: rgba(7, 40, 57, 0.56);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.content h1 , h2 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    color: #00bfff;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    margin-right: 10vh;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
