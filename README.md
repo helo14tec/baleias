@@ -1,0 +1,2 @@
+# baleias
+estático
